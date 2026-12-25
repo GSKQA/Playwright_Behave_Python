@@ -1,0 +1,12 @@
+Feature: Task functionality
+
+  Scenario Outline: Create Task functionality with Positive data
+
+    Given user login to the application
+    When user creates task '<task_name>' for customer '<customer_name>' and project '<project_name>'
+    Then logout_from_application
+
+    Examples:
+      |   customer_name       | project_name |   task_name    |
+      |   CNA_123_123          |   PRA_456     |   taskA1232     |
+
